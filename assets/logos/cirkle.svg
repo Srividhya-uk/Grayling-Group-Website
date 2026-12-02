@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58.97 19.45">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #0a1914;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect id="Rectangle_4878" data-name="Rectangle 4878" class="cls-1" x="11.43" width="4.16" height="19.41"/>
+      <path id="Path_208" data-name="Path 208" class="cls-1" d="M39.92.69V.14h-4.13l-1.13,5.51h-.27V.14h-4.11v19.28h4.1v-5.95h.27l1.13,5.95h4.13v-.55l-2.75-9.94v-.41l2.75-7.82Z"/>
+      <path id="Path_209" data-name="Path 209" class="cls-1" d="M41.69.14v19.28h7.71v-3.55h-3.61V.14h-4.1Z"/>
+      <path id="Path_210" data-name="Path 210" class="cls-1" d="M58.97,3.72V.14h-7.71v19.28h7.71v-3.55h-3.61v-4.02h2.4v-4.13h-2.4v-4h3.61Z"/>
+      <path id="Path_211" data-name="Path 211" class="cls-1" d="M9.66,19.44v-3.97c-3.14,0-5.69-2.55-5.69-5.69s2.55-5.69,5.69-5.69V.13C4.32.13,0,4.46,0,9.79s4.32,9.66,9.66,9.66h0Z"/>
+      <path id="Path_212" data-name="Path 212" class="cls-1" d="M28.42,7.15c0-3.86-3.12-6.99-6.98-7.01h-4.08v19.3h4.07v-5.27c.45,0,.89-.05,1.33-.13l1.17,5.38h4.22l-1.93-7.16c1.4-1.32,2.2-3.17,2.2-5.09h0ZM21.43,10.18v-6.06c1.67.03,3.01,1.4,2.98,3.08-.03,1.64-1.35,2.96-2.98,2.98h0Z"/>
+    </g>
+  </g>
+</svg>
